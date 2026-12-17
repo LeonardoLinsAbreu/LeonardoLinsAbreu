@@ -15,7 +15,7 @@ Olá! Sou o Leonardo e estou desenvolvendo minha trajetória em **Ciência de Da
 Tenho praticado **Python** em atividades de ETL e análise exploratória de dados, usando bibliotecas de análise e visualização. No momento, também estou aprendendo **Power BI** e ampliando meu portfólio na área de Dados, Analytics e BI.
 
 - 🐍 Praticando: Python, Pandas, NumPy, Matplotlib e Seaborn
-- 📊 Aprendendo: Power BI e visualização de dados
+- 📊 Aprendendo: Power BI, SQL e visualização de dados
 - 🔍 Interesses: ETL, análise exploratória de dados e Business Intelligence
 - 🎯 Objetivo: continuar aprendendo e contribuir com soluções orientadas por dados
 
