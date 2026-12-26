@@ -1,23 +1,23 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Leonardo+Lins." alt="Hi, I'm Leonardo Lins." />
 
-  <h3>Data Science &amp; Machine Learning</h3>
+  <h3>Ciência de Dados e Machine Learning</h3>
 
   <a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
+    <img src="https://img.shields.io/badge/Site-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site" />
   </a>
 </div>
 
 ## 📝 Sobre mim
 
-Olá! Sou o Leonardo e estou desenvolvendo minha trajetória em **Ciência de Dados e Machine Learning**. Gosto de explorar dados, encontrar padrões e transformar análises em informações claras.
+Olá! Sou o Leonardo Lins e estou construindo minha trajetória em **Ciência de Dados e Machine Learning**. Tenho interesse em transformar dados em informações claras e úteis, aplicando Python em análise exploratória, preparação de dados e visualização.
 
-Tenho praticado **Python** em atividades de ETL e análise exploratória de dados, usando bibliotecas de análise e visualização. No momento, também estou aprendendo **Power BI** e ampliando meu portfólio na área de Dados, Analytics e BI.
-
-- 🐍 Praticando: Python, Pandas, NumPy, Matplotlib e Seaborn
-- 📊 Aprendendo: Power BI, SQL e visualização de dados
-- 🔍 Interesses: ETL, análise exploratória de dados e Business Intelligence
-- 🎯 Objetivo: continuar aprendendo e contribuir com soluções orientadas por dados
+- Aprendendo: Power BI e SQL
+- Interesses: análise de dados, ETL e Business Intelligence
+- Objetivo: criar soluções orientadas por dados
 
 ## 🛠️ Ferramentas e tecnologias
 
@@ -29,6 +29,7 @@ Tenho praticado **Python** em atividades de ETL e análise exploratória de dado
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
