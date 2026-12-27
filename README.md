@@ -1,23 +1,28 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Leonardo+Lins." alt="Hi, I'm Leonardo Lins." />
 
-  <h3>Ciência de Dados e Machine Learning</h3>
+  <h3>Data Science &amp; Machine Learning</h3>
 
   <a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
-    <img src="https://img.shields.io/badge/Site-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site" />
+    <img src="https://img.shields.io/badge/Site-6C4AB6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site" />
   </a>
 </div>
 
-## 📝 Sobre mim
-
-Olá! Sou o Leonardo Lins e estou construindo minha trajetória em **Ciência de Dados e Machine Learning**. Tenho interesse em transformar dados em informações claras e úteis, aplicando Python em análise exploratória, preparação de dados e visualização.
-
-- Aprendendo: Power BI e SQL
-- Interesses: análise de dados, ETL e Business Intelligence
-- Objetivo: criar soluções orientadas por dados
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <h2>About Me</h2>
+      <p>Hello! I'm Leonardo Lins, an aspiring data science and machine learning enthusiast. I enjoy exploring data, finding patterns, and turning analysis into clear, useful insights.</p>
+      <p>I'm currently building my skills in Python, SQL, and Power BI, with a focus on data analysis, ETL, and visualization. I'm always eager to learn and grow in the field.</p>
+    </td>
+    <td width="40%" align="center">
+      <img src="assets/data-network.svg" alt="Animated data network visualization" width="360" />
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Ferramentas e tecnologias
 
