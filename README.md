@@ -1,23 +1,22 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/LeonardoLinsAbreu/leonardolins.github.io/main/assets/data-science.svg" width="38" alt="" /> Leonardo Lins de Abreu Borges</h1>
+<h1><img src="assets/data-science-violet.svg" width="42" alt="" align="absmiddle" /> Leonardo Lins de Abreu Borges</h1>
 
-<table>
-  <tr>
-    <td width="60%" valign="middle">
-      <p>Hello! I'm Leonardo, a Data Science and Machine Learning student who enjoys turning curiosity into questions, data into discoveries, and analysis into clear stories.</p>
-      <p>I'm developing my skills in Python, Power BI, and SQL, and I'm always open to learning, sharing ideas, and connecting with people in technology and data.</p>
-      <p><strong>Socials:</strong> 🌐</p>
-      <a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-      </a>
-      <a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
-        <img src="https://img.shields.io/badge/Site-6C4AB6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal website" />
-      </a>
-    </td>
-    <td width="40%" align="center">
-      <img src="assets/data-science-animated.svg" alt="Animated version of my website's orbital data science icon" width="280" />
-    </td>
-  </tr>
-</table>
+<img align="right" src="assets/data-science-animated.svg" alt="Animated violet orbital data science icon" width="300" />
+
+<p>Hello! I'm Leonardo Lins de Abreu Borges, a Data Science and Machine Learning student who enjoys turning curiosity into questions, data into discoveries, and analysis into clear stories.</p>
+
+<p>I'm building my skills in Python, SQL, and Power BI, exploring how to prepare, analyze, and visualize data to support better decisions.</p>
+
+<p>I'm especially excited to learn more about Artificial Intelligence: how machine learning models are built, how intelligent systems learn from data, and how AI can be applied responsibly to real-world challenges. I'm eager to keep learning, exchange ideas, and connect with people in technology and data.</p>
+
+<p><strong>Socials:</strong> 🌐</p>
+<a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
+  <img src="https://img.shields.io/badge/Site-6C4AB6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal website" />
+</a>
+
+<br clear="right" />
 
 ## 🛠️ Ferramentas e tecnologias
 
