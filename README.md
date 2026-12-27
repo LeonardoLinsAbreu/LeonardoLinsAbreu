@@ -1,25 +1,20 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Leonardo+Lins." alt="Hi, I'm Leonardo Lins." />
-
-  <h3>Data Science &amp; Machine Learning</h3>
-
-  <a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
-    <img src="https://img.shields.io/badge/Site-6C4AB6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Site" />
-  </a>
-</div>
+<h1 align="center"><img src="https://raw.githubusercontent.com/LeonardoLinsAbreu/leonardolins.github.io/main/assets/data-science.svg" width="38" alt="" /> Leonardo Lins de Abreu Borges</h1>
 
 <table>
   <tr>
     <td width="60%" valign="middle">
-      <h2>About Me</h2>
-      <p>Hello! I'm Leonardo Lins, an aspiring data science and machine learning enthusiast. I enjoy exploring data, finding patterns, and turning analysis into clear, useful insights.</p>
-      <p>I'm currently building my skills in Python, SQL, and Power BI, with a focus on data analysis, ETL, and visualization. I'm always eager to learn and grow in the field.</p>
+      <p>Hello! I'm Leonardo, a Data Science and Machine Learning student who enjoys turning curiosity into questions, data into discoveries, and analysis into clear stories.</p>
+      <p>I'm developing my skills in Python, Power BI, and SQL, and I'm always open to learning, sharing ideas, and connecting with people in technology and data.</p>
+      <p><strong>Socials:</strong> 🌐</p>
+      <a href="https://www.linkedin.com/in/leonardo-lins-de-abreu-borges-93074a376">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+      <a href="https://leonardolinsabreu.github.io/leonardolins.github.io/">
+        <img src="https://img.shields.io/badge/Site-6C4AB6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal website" />
+      </a>
     </td>
     <td width="40%" align="center">
-      <img src="assets/data-network.svg" alt="Animated data network visualization" width="360" />
+      <img src="assets/data-science-animated.svg" alt="Animated version of my website's orbital data science icon" width="280" />
     </td>
   </tr>
 </table>
