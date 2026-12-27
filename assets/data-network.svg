@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="340" viewBox="0 0 420 340" fill="none">
+  <defs>
+    <linearGradient id="link" x1="46" y1="68" x2="370" y2="278" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset=".52" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="core" x1="145" y1="132" x2="276" y2="219" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312E81"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#8B5CF6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <style>
+      .links { stroke: url(#link); stroke-width: 1.5; stroke-opacity: .46; }
+      .data-flow { stroke: #C4B5FD; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 3 15; animation: flow 3.2s linear infinite; }
+      .node { transform-box: fill-box; transform-origin: center; animation: breathe 2.8s ease-in-out infinite; }
+      .node:nth-child(2n) { animation-delay: -.9s; }
+      .node:nth-child(3n) { animation-delay: -1.8s; }
+      .orbit { transform-box: fill-box; transform-origin: center; animation: rotate 24s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -72; } }
+      @keyframes breathe { 0%, 100% { opacity: .72; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.12); } }
+      @keyframes rotate { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+
+  <circle cx="210" cy="170" r="150" fill="url(#aura)"/>
+  <circle cx="210" cy="170" r="133" stroke="#94A3B8" stroke-opacity=".16" stroke-dasharray="2 8"/>
+  <ellipse cx="210" cy="170" rx="118" ry="56" transform="rotate(-32 210 170)" stroke="#94A3B8" stroke-opacity=".14"/>
+  <ellipse class="orbit" cx="210" cy="170" rx="118" ry="56" transform="rotate(32 210 170)" stroke="#94A3B8" stroke-opacity=".14" stroke-dasharray="2 7"/>
+
+  <g class="links">
+    <path d="M50 104 104 62 167 78 210 51 272 77 342 67 374 127 351 202 365 260 296 282 235 301 166 278 91 286 53 226 39 160 50 104Z"/>
+    <path d="M50 104 131 137 167 78 210 51 222 120 272 77 303 139 342 67 303 139 374 127 303 139 351 202 303 139 276 222 351 202 296 282 276 222 235 301 222 120 276 222 166 278 176 211 91 286 176 211 53 226 131 137 39 160 131 137 210 51"/>
+    <path d="M131 137 176 211 222 120 303 139 276 222 176 211 131 137"/>
+  </g>
+  <g class="data-flow" fill="none">
+    <path d="M50 104 131 137 176 211 276 222 351 202"/>
+    <path d="M39 160 131 137 222 120 303 139 342 67"/>
+    <path d="M91 286 176 211 222 120 272 77 374 127"/>
+  </g>
+
+  <g fill="#A78BFA" opacity=".42" filter="url(#glow)">
+    <circle cx="50" cy="104" r="8"/><circle cx="104" cy="62" r="7"/>
+    <circle cx="167" cy="78" r="8"/><circle cx="210" cy="51" r="7"/>
+    <circle cx="272" cy="77" r="8"/><circle cx="342" cy="67" r="7"/>
+    <circle cx="374" cy="127" r="8"/><circle cx="351" cy="202" r="7"/>
+    <circle cx="365" cy="260" r="8"/><circle cx="296" cy="282" r="7"/>
+    <circle cx="235" cy="301" r="8"/><circle cx="166" cy="278" r="7"/>
+    <circle cx="91" cy="286" r="8"/><circle cx="53" cy="226" r="7"/>
+    <circle cx="39" cy="160" r="8"/><circle cx="131" cy="137" r="8"/>
+    <circle cx="222" cy="120" r="8"/><circle cx="303" cy="139" r="8"/>
+    <circle cx="176" cy="211" r="8"/><circle cx="276" cy="222" r="8"/>
+  </g>
+
+  <g fill="#0F172A" stroke="url(#link)" stroke-width="2">
+    <circle class="node" cx="50" cy="104" r="4"/>
+    <circle class="node" cx="104" cy="62" r="3.5"/>
+    <circle class="node" cx="167" cy="78" r="4"/>
+    <circle class="node" cx="210" cy="51" r="3.5"/>
+    <circle class="node" cx="272" cy="77" r="4"/>
+    <circle class="node" cx="342" cy="67" r="3.5"/>
+    <circle class="node" cx="374" cy="127" r="4"/>
+    <circle class="node" cx="351" cy="202" r="3.5"/>
+    <circle class="node" cx="365" cy="260" r="4"/>
+    <circle class="node" cx="296" cy="282" r="3.5"/>
+    <circle class="node" cx="235" cy="301" r="4"/>
+    <circle class="node" cx="166" cy="278" r="3.5"/>
+    <circle class="node" cx="91" cy="286" r="4"/>
+    <circle class="node" cx="53" cy="226" r="3.5"/>
+    <circle class="node" cx="39" cy="160" r="4"/>
+    <circle class="node" cx="131" cy="137" r="4"/>
+    <circle class="node" cx="222" cy="120" r="4"/>
+    <circle class="node" cx="303" cy="139" r="4"/>
+    <circle class="node" cx="176" cy="211" r="4"/>
+    <circle class="node" cx="276" cy="222" r="4"/>
+  </g>
+
+  <g>
+    <rect x="145" y="130" width="130" height="82" rx="19" fill="#8B5CF6" opacity=".2" filter="url(#glow)"/>
+    <rect x="151" y="135" width="118" height="72" rx="17" fill="url(#core)" stroke="#A78BFA" stroke-opacity=".78"/>
+    <path d="M171 158c0-5 17-9 39-9s39 4 39 9-17 9-39 9-39-4-39-9Z" fill="#C4B5FD" fill-opacity=".92"/>
+    <path d="M171 158v12c0 5 17 9 39 9s39-4 39-9v-12" stroke="#C4B5FD" stroke-width="2"/>
+    <path d="M171 170v12c0 5 17 9 39 9s39-4 39-9v-12" stroke="#A5B4FC" stroke-width="2"/>
+    <path d="M171 182v5c0 5 17 9 39 9s39-4 39-9v-5" stroke="#818CF8" stroke-width="2"/>
+    <circle cx="253" cy="148" r="3" fill="#67E8F9"/>
+    <circle cx="253" cy="159" r="2" fill="#67E8F9" opacity=".8"/>
+  </g>
+
+  <g fill="#67E8F9">
+    <circle cx="86" cy="124" r="2.5"/><circle cx="328" cy="176" r="2.5"/>
+    <circle cx="121" cy="252" r="2"/><circle cx="315" cy="247" r="2"/>
+  </g>
+</svg>
